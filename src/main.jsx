@@ -58,7 +58,7 @@ function App(){
         {page.steps.map(([title,text],n)=><Stage key={title} title={title} text={text} number={n+1} selected={index===n} onClick={()=>open(index===n?-1:n)}/>)}
         <a className="next" href={'#'+chapters[(id+1)%3].key}>{id===2?'برگشت به شروع':'بخش بعدی'} ←</a>
       </section>
-      <figure><Circuit stage={index+1}/><figcaption>سه نسخهٔ برنامه از یک پایگاه داده استفاده می‌کنند</figcaption></figure>
+      <figure><Circuit stage={index+1}/><figcaption>سه نسخهٔ برنامه پشت Nginx از یک پایگاه داده استفاده می‌کنند</figcaption></figure>
     </main>
     <footer>هلنا دهخوارقانیان<span>آزمایش ششم</span></footer>
   </>;
