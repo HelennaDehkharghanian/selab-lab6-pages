@@ -1,0 +1,8 @@
+{
+ "name":"selab-lab6-pages",
+ "private":true,
+ "type":"module",
+ "scripts":{"build":"vite build","test":"vitest run","e2e":"node e2e.mjs","lint":"eslint src"},
+ "dependencies":{"react":"19.2.4","react-dom":"19.2.4"},
+ "devDependencies":{"eslint":"9.39.1","eslint-plugin-react":"7.37.5","vite":"7.3.5","vitest":"4.0.18","playwright":"1.56.1"}
+}
